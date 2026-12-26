@@ -23,3 +23,4 @@ Researcher at the intersection of Machine Learning and Mechanical Engineering, C
 
 - Email: [zhanglizhong@s.dlu.edu.cn](mailto:zhanglizhong@s.dlu.edu.cn)
 - Google Scholar: [Lizhong Zhang](https://scholar.google.com/citations?user=Y2wZ1IYAAAAJ)
+- ORCID: [0009-0009-2030-5411](https://orcid.org/0009-0009-2030-5411)
