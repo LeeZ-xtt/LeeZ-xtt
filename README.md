@@ -18,3 +18,7 @@ Researcher at the intersection of Machine Learning and Mechanical Engineering, C
 
 - Python, PyTorch, NumPy
 - C
+
+## Contact
+
+- Email: [zhanglizhong@s.dlu.edu.cn](mailto:zhanglizhong@s.dlu.edu.cn)
